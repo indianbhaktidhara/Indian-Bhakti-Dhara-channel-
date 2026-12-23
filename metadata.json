@@ -1,0 +1,6 @@
+{
+  "name": "Bhakti Dhara",
+  "description": "Official devotional video companion, sacred mantra japa counter, and creator growth hub for Indian Bhakti Dhara (@indianbhaktidhara).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

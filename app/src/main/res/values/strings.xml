@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Bhakti Dhara</string>
+    <string name="channel_full_name">Indian Bhakti Dhara</string>
+    <string name="channel_handle">&#64;indianbhaktidhara</string>
+    <string name="channel_tagline">Aarti, Shiva Tatva, Sanwariya Seth &amp; Spiritual Wisdom</string>
+    <string name="nav_channel">Channel</string>
+    <string name="nav_devotion">Devotion</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_creator">Creator Hub</string>
+    <string name="action_subscribe">Subscribe</string>
+    <string name="action_refresh">Refresh Feed</string>
+    <string name="action_retry">Retry Sync</string>
+    <string name="action_open_youtube">Open on YouTube</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save Video</string>
+    <string name="action_saved">Saved</string>
+    <string name="search_videos_hint">Search bhajans, aarti, katha…</string>
+    <string name="empty_saved_title">No Saved Videos Yet</string>
+    <string name="empty_saved_subtitle">Tap the bookmark icon on any bhajan, aarti, or discourse to keep it handy for daily listening.</string>
+    <string name="offline_feed_banner">Unable to reach YouTube right now. Check connection or open the channel directly.</string>
+</resources>
